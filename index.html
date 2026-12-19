@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="blue" style="--h:231">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#5365c0">
+<title>妇产科学 · 知学题库</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css?v=8.0">
+</head>
+<body class="locked">
+<svg width="0" height="0" style="position:absolute;width:0;height:0" aria-hidden="true">
+<symbol id="logo" viewBox="0 0 32 32"><path fill="currentColor" d="M3 6Q10 6 15 10V27Q10 23 3 23ZM17 10Q21 6 29 6V23Q21 23 17 27Z"/><path stroke="var(--accent)" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.1" d="M5 16h5l2-4 4 9 4-9 2 4h5"/></symbol>
+</svg>
+<div id="sky" aria-hidden="true"><canvas class="flow"></canvas></div>
+<main id="gate">
+ <form id="signIn" class="gateCard">
+  <div class="gateHead">
+   <canvas class="flow" aria-hidden="true"></canvas>
+   <div class="identity"><span class="mark"><svg><use href="#logo"/></svg></span>知学题库</div>
+   <div class="gateCourse"><small>OBSTETRICS &amp; GYNECOLOGY</small><h1>妇产科学</h1><span>共 3,519 题</span></div>
+  </div>
+  <div class="gateBody">
+   <label for="password">访问密码</label>
+   <div class="passwordBox"><i data-icon="lock"></i><input type="password" inputmode="numeric" autocomplete="off" id="password" placeholder="请输入密码" required aria-describedby="loginNotice"><button type="button" id="eye" aria-label="显示密码"><i data-icon="eye"></i></button></div>
+   <p id="loginNotice" role="alert"></p>
+   <button class="btn primary wide" type="submit">进入题库 <i data-icon="arrow"></i></button>
+   <div class="author" aria-label="作者2023341011于颜铭">作者<span>2023341011</span>于颜铭</div>
+  </div>
+ </form>
+</main>
+<div id="app" class="shell hidden">
+ <aside class="sidebar" id="sidebar">
+  <div class="brand"><span class="mark"><svg><use href="#logo"/></svg></span><div class="brand-text"><strong>知学题库</strong><small>MEDICAL STUDY</small></div></div>
+  <button class="btn small mobile-close" id="mobileClose" data-act="mobile-close" aria-label="关闭菜单"><i data-icon="close"></i></button>
+  <nav aria-label="全部功能"><div><div class="nav-caption">学习空间</div><div class="nav-set" id="navSet"></div></div></nav>
+  <div class="side-bottom"><div class="side-note" id="sideSummary"></div><button class="btn small wide" data-act="backup-export"><i data-icon="download"></i> 导出学习备份</button></div>
+ </aside>
+ <div class="main">
+  <header class="topbar">
+   <button class="btn mobile-menu-button" id="mobileMenuButton" data-act="mobile-menu" aria-label="打开菜单" aria-expanded="false" aria-controls="drawer" aria-haspopup="dialog"><i data-icon="menu"></i></button>
+   <div><div class="eyebrow" id="sectionName">妇产科学</div><div class="page-title" id="topTitle">学习概览</div></div>
+   <div class="top-actions"><span class="save-pill" id="savePill"></span><button class="btn small" data-act="nav" data-view="settings" aria-label="主题与设置" title="主题与设置"><i data-icon="palette"></i><span>主题</span></button><button class="btn small" data-act="lock" title="锁定题库" aria-label="锁定题库"><i data-icon="lock"></i></button></div>
+  </header>
+  <main id="stage" class="main-content"></main>
+ </div>
+</div>
+<nav class="mobile-tabs" aria-label="快捷导航"></nav>
+<dialog id="drawer" aria-label="功能菜单"></dialog>
+<dialog id="aux" aria-labelledby="auxTitle"></dialog>
+<dialog id="picker" aria-label="章节、小节与题型"></dialog>
+<dialog id="sheetBox" aria-label="本次答题卡"></dialog>
+<input type="file" id="filePicker" accept=".zip,.docx,.json,.txt,.md,.html,.htm" multiple hidden>
+<input type="file" id="backupPicker" accept=".json" hidden>
+<div class="drop-overlay" id="dropOverlay"><div class="drop-inner">松开以导入题库</div></div>
+<div id="toast" class="toast" role="status"></div>
+<div id="busyBanner" class="toast hidden" role="status"></div>
+<script>const SITE={"key": "obgyn", "name": "妇产科学", "id": "obgyn-renwei-1", "en": "OBSTETRICS & GYNECOLOGY", "count": 3519, "theme": "rose", "disputes": true, "noExp": false};</script>
+<script src="./jszip.min.js"></script>
+<script src="./app.js?v=8.0"></script>
+</body></html>
